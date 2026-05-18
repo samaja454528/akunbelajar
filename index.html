@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Daftar Akun Belajar Siswa</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="anime-bg"></div>
+
+    <div class="container">
+
+        <div class="title-box">
+            <h1>✨ Daftar Akun Belajar ✨</h1>
+            <p>Cari & copy email siswa dengan mudah</p>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari nama atau email..."
+            >
+        </div>
+
+        <div class="info-box">
+            Total Siswa:
+            <span id="totalStudent">0</span>
+        </div>
+
+        <div id="studentList" class="student-list"></div>
+
+        <div id="pagination" class="pagination"></div>
+
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">
+        ✨ Email berhasil dicopy!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
